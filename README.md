@@ -6,7 +6,7 @@ Si chiama Byte 🐾 e ama giocare, passeggiare e sfoggiare nuovi accessori. 🎮
 ## 💻 Scegli il tuo sistema operativo
 
 - 🪟 **Windows:** scarica ed estrai `HuskyPet_Windows`, poi avvia `Avvia_Husky_Pet.bat`
-- 🐧 **Linux:** scarica ed estrai `HuskyPet_Linux`, poi avvia `Avvia_Husky_Pet.sh`
+- 🐧 **Linux:** scarica ed estrai `HuskyPet_Linux`, poi avvia `Avvia_Husky_Pet.sh` sul terminale
 
 ## ✨ Cosa sa fare
 
